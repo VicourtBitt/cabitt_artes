@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos Personalizados - CabbitArts</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <!-- Header -->
+  <header><!-- Render via JS (header.js) --></header>
+
+  <!-- Hero Section -->
+  <section class="hero-projetos">
+    <div class="container">
+      <h1>Projetos Personalizados</h1>
+      <p class="subtitle">Um papel de parede único, do jeito que você sonhou</p>
+      <p>No Studio CabbitArts, acreditamos que cada ambiente merece exclusividade. 
+      Por isso, oferecemos um serviço especial de criação de papéis de parede 
+      sob medida, desenhados de acordo com sua ideia, estilo e necessidade.</p>
+    </div>
+  </section>
+
+  <!-- Conteúdo Principal -->
+  <section class="projetos-content">
+    <div class="container">
+      <div class="intro-text fade-in">
+        <p>Seja para o seu quarto, sala, escritório ou um projeto comercial, 
+        nossa equipe transforma suas referências e inspirações em uma peça única. 
+        Do esboço inicial à impressão final, cuidamos de todos os detalhes para que 
+        você tenha uma obra exclusiva em suas paredes.</p>
+
+        <div class="highlight-text">
+          <p>Você imagina, nós criamos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria de Inspiração -->
+  <section class="destaque-section">
+    <div class="container">
+      <h2>Exemplos de Projetos Personalizados</h2>
+      <div class="destaque-grid fade-in">
+        <div class="destaque-main">
+          🎨
+          <div class="destaque-overlay">
+            <h3>Arte Abstrata Exclusiva</h3>
+            <p>Criação baseada em referências fornecidas pelo cliente</p>
+          </div>
+        </div>
+        <div class="destaque-small">
+          🌿
+          <div class="destaque-overlay">
+            <h3>Natureza Minimalista</h3>
+            <p>Elementos naturais com estilo sofisticado</p>
+          </div>
+        </div>
+        <div class="destaque-small">
+          🌌
+          <div class="destaque-overlay">
+            <h3>Universo Onírico</h3>
+            <p>Papel de parede inspirado em sonhos e galáxias</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Funciona -->
+  <section class="processo-section">
+    <div class="container">
+      <h2>Como Funciona o Pedido</h2>
+      <div class="processo-steps">
+        <div class="step-card fade-in">
+          <div class="step-number">1</div>
+          <h3>Preencha o Formulário</h3>
+          <p>Compartilhe sua ideia, referências visuais e o ambiente onde deseja aplicar o papel de parede</p>
+        </div>
+        <div class="step-card fade-in">
+          <div class="step-number">2</div>
+          <h3>Receba a Proposta</h3>
+          <p>Nossa equipe entrará em contato com um orçamento e uma prévia digital</p>
+        </div>
+        <div class="step-card fade-in">
+          <div class="step-number">3</div>
+          <h3>Aprovação do Cliente</h3>
+          <p>Com a sua aprovação, seguimos para a finalização do design</p>
+        </div>
+        <div class="step-card fade-in">
+          <div class="step-number">4</div>
+          <h3>Produção e Entrega</h3>
+          <p>Seu papel de parede é impresso com qualidade premium e enviado com segurança</p>
+        </div>
+      </div>
+
+      <!-- CTA Formulário -->
+      <div class="cta-formulario fade-in">
+        <h3>Pronto para transformar sua ideia em realidade?</h3>
+        <p>Clique abaixo e preencha nosso formulário para iniciar seu projeto personalizado</p>
+        <a href="https://forms.gle/exemplo-form" target="_blank" class="form-button">Solicitar Projeto</a>
+      </div>
+
+      <!-- Observações -->
+      <div class="observacoes fade-in">
+        <h3>Observações Importantes:</h3>
+        <ul>
+          <li>O valor do projeto é definido conforme a complexidade e o tamanho solicitado.</li>
+          <li>O prazo de produção pode variar entre 20 e 45 dias úteis, dependendo da demanda.</li>
+          <li>Pedidos personalizados não possuem devolução, já que são feitos sob medida.</li>
+          <li>É responsabilidade do cliente fornecer medidas e informações corretas do espaço.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer><!-- Render via JS (footer.js) --></footer>
+
+  <script>
+    // Animação suave ao rolar
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(30px)';
+      el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+      observer.observe(el);
+    });
+  </script>
+  <script src="./components/header.js"></script>
+  <script src="./components/footer.js"></script>
+</body>
+</html>

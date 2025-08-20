@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coleções Exclusivas - CabbitArts</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <!-- Header -->
+  <header><!-- Render via JS (header.js) --></header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Coleções Exclusivas</h1>
+      <p>Obras autorais únicas para transformar seu ambiente</p>
+    </div>
+  </section>
+
+  <!-- Loja Section -->
+    <section class="colecoes-section">
+    <div class="container loja-grid">
+        
+        <!-- Filtro Lateral -->
+        <aside class="filtro-bar">
+        <h3>Filtros</h3>
+
+        <div class="filtro-group">
+            <h4>Tipo de Produto</h4>
+            <label><input type="checkbox"> Painel de Parede</label>
+            <label><input type="checkbox"> Papel de Parede</label>
+            <label><input type="checkbox"> Roda Teto</label>
+        </div>
+
+        <div class="filtro-group">
+            <h4>Cor</h4>
+            <div class="filtro-cores">
+            <span class="cor-swatch" style="background:#ff8a80"></span>
+            <span class="cor-swatch" style="background:#ffd180"></span>
+            <span class="cor-swatch" style="background:#80d8ff"></span>
+            <span class="cor-swatch" style="background:#a7ffeb"></span>
+            <span class="cor-swatch" style="background:#d1c4e9"></span>
+            </div>
+        </div>
+
+        <div class="filtro-group">
+            <h4>Tamanho</h4>
+            <label><input type="checkbox"> 0.53m</label>
+            <label><input type="checkbox"> 1.06m</label>
+            <label><input type="checkbox"> 3.18m</label>
+        </div>
+
+        <div class="filtro-group">
+            <h4>Disponibilidade</h4>
+            <label><input type="checkbox"> Em Estoque</label>
+            <label><input type="checkbox"> Sob Encomenda</label>
+        </div>
+        </aside>
+
+        <!-- Produtos -->
+        <div class="produtos-area">
+        
+        <!-- Dropdowns -->
+        <div class="produtos-toolbar">
+            <label>
+            Itens por página:
+            <select>
+                <option>12</option>
+                <option>24</option>
+                <option selected>48</option>
+            </select>
+            </label>
+
+            <label>
+            Organizar por:
+            <select>
+                <option>Mais vendidos</option>
+                <option>Menor preço</option>
+                <option>Maior preço</option>
+                <option>Mais recentes</option>
+            </select>
+            </label>
+        </div>
+
+        <!-- Grid de Produtos -->
+        <div class="produtos-grid">
+            
+            <!-- Card 1 -->
+            <div class="produto-card fade-in">
+            <div class="produto-image" style="background-image:url('img/colecao-infantil.jpg')"></div>
+            <div class="produto-info">
+                <h3>Infantil - Selva Colorida</h3>
+                <p>Painel cheio de cores para estimular a imaginação das crianças</p>
+                <span class="produto-badge">Sob Encomenda</span>
+                <button class="cta-button">Ver Detalhes</button>
+            </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="produto-card fade-in">
+            <div class="produto-image" style="background-image:url('img/colecao-estrelas.jpg')"></div>
+            <div class="produto-info">
+                <h3>Infantil - Estrelas</h3>
+                <p>Um toque mágico para o quarto dos pequenos sonhadores</p>
+                <span class="produto-badge disponivel">Em Estoque</span>
+                <button class="cta-button">Ver Detalhes</button>
+            </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="produto-card fade-in">
+            <div class="produto-image" style="background-image:url('img/colecao-botanica.jpg')"></div>
+            <div class="produto-info">
+                <h3>Botânica Tropical</h3>
+                <p>Folhagens exuberantes que trazem frescor e elegância</p>
+                <span class="produto-badge">Sob Encomenda</span>
+                <button class="cta-button">Ver Detalhes</button>
+            </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="produto-card fade-in">
+            <div class="produto-image" style="background-image:url('img/colecao-geometrica.jpg')"></div>
+            <div class="produto-info">
+                <h3>Geométrica Moderna</h3>
+                <p>Padrões minimalistas para quem ama design contemporâneo</p>
+                <span class="produto-badge disponivel">Em Estoque</span>
+                <button class="cta-button">Ver Detalhes</button>
+            </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="produto-card fade-in">
+            <div class="produto-image" style="background-image:url('img/colecao-mar.jpg')"></div>
+            <div class="produto-info">
+                <h3>Ocean Vibes</h3>
+                <p>Inspirado no mar, ideal para trazer leveza e frescor ao ambiente</p>
+                <span class="produto-badge">Sob Encomenda</span>
+                <button class="cta-button">Ver Detalhes</button>
+            </div>
+            </div>
+
+        </div>
+        </div>
+    </div>
+    </section>
+
+
+  <!-- Footer -->
+  <footer><!-- Render via JS (footer.js) --></footer>
+
+  <script src="./components/header.js"></script>
+  <script src="./components/footer.js"></script>
+</body>
+</html>

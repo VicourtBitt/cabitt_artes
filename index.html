@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CabbitArts - Transforme sua parede em uma obra de arte!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header><!-- Render via JS (header.js) --></header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Transforme sua parede em uma obra de arte!</h1>
+                <p>Papéis de parede personalizados, feitos à mão, criados para dar identidade única ao seu ambiente.</p>
+                <a href="#colecoes" class="cta-button">Explorar Coleções</a>
+            </div>
+            <div class="hero-image">
+                <div class="room-preview floating"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valores Section -->
+    <section class="valores" id="valores">
+        <div class="container">
+            <h2 class="section-title">Nossos Pilares</h2>
+            <div class="valores-grid">
+                <div class="valor-card fade-in">
+                    <div class="valor-icon">✨</div>
+                    <h3>Exclusividade</h3>
+                    <p>Cada projeto é único e feito totalmente à mão. Seja um papel de parede do catálogo autoral, seja uma criação personalizada, garantimos que você terá algo que não se encontra em nenhum outro lugar.</p>
+                </div>
+                <div class="valor-card fade-in">
+                    <div class="valor-icon">🎨</div>
+                    <h3>Criatividade</h3>
+                    <p>Mais do que desenhar, nossa criatividade é sensibilidade. É captar sentimentos e traduzi-los em cores, formas e texturas que tocam quem olha. Criamos não apenas para ser belo, mas para provocar emoções.</p>
+                </div>
+                <div class="valor-card fade-in">
+                    <div class="valor-icon">⭐</div>
+                    <h3>Excelência</h3>
+                    <p>Da criação à produção, trabalhamos com rigor e cuidado. Excelência é o padrão que seguimos para garantir qualidade estética e técnica impecáveis — desde o traço feito à mão até a impressão final.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coleções Section -->
+    <section class="colecoes" id="colecoes">
+        <div class="container">
+            <h2 class="section-title">Nossas Coleções</h2>
+            <div class="colecoes-grid">
+                <div class="colecao-card fade-in">
+                    <div class="colecao-image">🚀</div>
+                    <div class="colecao-content">
+                        <h3>Astronauta</h3>
+                        <p>Explore o universo com designs que levam a imaginação além das estrelas.</p>
+                    </div>
+                </div>
+                <div class="colecao-card fade-in">
+                    <div class="colecao-image">🦁</div>
+                    <div class="colecao-content">
+                        <h3>Safari</h3>
+                        <p>Aventuras selvagens com animais e paisagens da natureza africana.</p>
+                    </div>
+                </div>
+                <div class="colecao-card fade-in">
+                    <div class="colecao-image">🌿</div>
+                    <div class="colecao-content">
+                        <h3>Botânica</h3>
+                        <p>A exuberância da natureza com folhagens e flores delicadamente desenhadas.</p>
+                    </div>
+                </div>
+                <div class="colecao-card fade-in">
+                    <div class="colecao-image">◆</div>
+                    <div class="colecao-content">
+                        <h3>Geométrica</h3>
+                        <p>Formas e padrões que criam harmonia visual com linhas modernas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Artistas Section -->
+    <section class="cta-artistas">
+        <div class="container">
+            <h2>Você é um artista independente?</h2>
+            <p>Junte-se à nossa comunidade criativa e transforme sua arte em papéis de parede únicos!</p>
+            <a href="#contato" class="cta-button-secondary">Participe Conosco</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer><!-- Render via JS (footer.js) --></footer>
+
+    <script>
+        // Animação suave ao rolar
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observar elementos para animação
+        document.querySelectorAll('.fade-in').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(el);
+        });
+
+        // Scroll suave para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Efeito parallax suave no hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+    </script>
+    <script src="./components/header.js"></script>
+    <script src="./components/footer.js"></script>
+</body>
+</html>
